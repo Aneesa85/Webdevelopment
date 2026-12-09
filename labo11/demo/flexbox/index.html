@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<style>
+    .box1{background:green;}
+    .box2{background:blue;}
+    .box3{background:red;}
+    .box4{background:magenta;}
+    .box5{background:yellow;}
+    .box6{background:pink;}
+</style>
+<div class = "container">
+    <div class = "boxA box1">One</div>
+    <div class = "boxB box2">two</div>
+    <div class = "boxA box3">three</div>
+    <div class = "boxA box4">four</div>
+    <div class = "boxA box5">five</div>
+    <div class = "boxA box6">six</div>
+</div>
+<style>
+    .container{
+        display: flex;
+        border:3px solid black;
+        flex-direction:row;
+        flex-wrap: wrap;
+    }
+    .box{
+        flex: 0 1 auto; /* default, eerste is dat hij niet groter mag worden, tweede gaat shrinken, derde: basis grootte en als ik de eerste verander naar 1 dan wil ik dat elke pakje groeit om container vol te krijgen, 0 betekent je mag niet groeien*/
+        padding: 15px;
+        font-size: 4em;
+        width: 120px;
+    }
+    .boxA{
+        flex: 1 1 auto; /* */
+        padding: 15px;
+        font-size: 4em;
+        width: 200px;
+    }
+    .boxB{
+        flex: 5 1 auto; /* Als er plaats is zal box 2 proportioneel 5 keer groter wordend dan box A */
+        padding: 15px;
+        font-size: 4em;
+        width: 200px;
+    }
+</style>
+
+</body>
+</html>
